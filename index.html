@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Personal Landing Page | Profil Siswa</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: #0f172a;
+      color: #e5e7eb;
+    }
+
+    /* NAVBAR */
+    nav {
+      position: fixed;
+      top: 0;
+      width: 100%;
+      padding: 20px 60px;
+      background: rgba(15, 23, 42, 0.85);
+      backdrop-filter: blur(10px);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+    }
+
+    nav h1 {
+      color: #38bdf8;
+      font-size: 22px;
+    }
+
+    nav a {
+      color: #e5e7eb;
+      margin-left: 25px;
+      text-decoration: none;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    /* HERO */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      padding: 120px 60px;
+      gap: 60px;
+    }
+
+    .hero-text {
+      flex: 1;
+    }
+
+    .hero-text h2 {
+      font-size: 48px;
+      font-weight: 700;
+      line-height: 1.2;
+    }
+
+    .hero-text span {
+      color: #38bdf8;
+    }
+
+    .hero-text p {
+      margin: 20px 0;
+      font-size: 16px;
+      color: #cbd5f5;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 30px;
+      background: #38bdf8;
+      color: #0f172a;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 10px 30px rgba(56,189,248,0.4);
+    }
+
+    .hero-img img {
+      width: 320px;
+      border-radius: 50%;
+      border: 6px solid #38bdf8;
+    }
+
+    /* SECTION */
+    section {
+      padding: 100px 60px;
+    }
+
+    .title {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .title h3 {
+      font-size: 32px;
+      color: #38bdf8;
+    }
+
+    .title p {
+      color: #94a3b8;
+      margin-top: 10px;
+    }
+
+    /* ABOUT */
+    .about {
+      max-width: 900px;
+      margin: auto;
+      text-align: center;
+      line-height: 1.9;
+      color: #cbd5f5;
+    }
+
+    /* SKILLS */
+    .skills {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skill {
+      padding: 10px 20px;
+      border: 1px solid #38bdf8;
+      border-radius: 30px;
+      font-size: 14px;
+      transition: 0.3s;
+    }
+
+    .skill:hover {
+      background: #38bdf8;
+      color: #0f172a;
+    }
+
+    /* EDUCATION */
+    .timeline {
+      max-width: 800px;
+      margin: auto;
+    }
+
+    .item {
+      background: #020617;
+      padding: 25px;
+      border-left: 4px solid #38bdf8;
+      margin-bottom: 25px;
+      border-radius: 8px;
+    }
+
+    .item h4 {
+      color: #38bdf8;
+    }
+
+    /* CONTACT */
+    .contact {
+      text-align: center;
+    }
+
+    .contact p {
+      margin-bottom: 20px;
+      color: #cbd5f5;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px;
+      font-size: 14px;
+      background: #020617;
+      color: #64748b;
+    }
+
+    /* RESPONSIVE */
+    @media(max-width: 768px) {
+      nav {
+        padding: 20px 30px;
+      }
+
+      .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+      }
+
+      .hero-text h2 {
+        font-size: 36px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <h1>MERVI.COM</h1>
+  <div>
+    <a href="#home">Home</a>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="home">
+  <div class="hero-text">
+    <h2>Halo, Saya <span>mervi</span></h2>
+    <p>Siswa sma budiluhur</p>
+    <a href="#contact" class="btn">Hubungi Saya</a>
+  </div>
+  <div class="hero-img">
+    <img src="foto.jpg" alt="Foto Profil">
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+  <div class="title">
+    <h3>Tentang Saya</h3>
+    <p>Perkenalan singkat</p>
+  </div>
+  <div class="about">
+    saya siswa sma budiluhur hobi saya berolahraga
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <div class="title">
+    <h3>Skill</h3>
+    <p>ada dua hal</p>
+  </div>
+  <div class="skills">
+    <div class="skill">game</div>
+    <div class="skill">olahraga</div>
+  </div>
+</section>
+
+<!-- EDUCATION -->
+<section id="education">
+  <div class="title">
+    <h3>Pendidikan</h3>
+    <p>Riwayat pendidikan saya</p>
+  </div>
+  <div class="timeline">
+    <div class="item">
+      <h4>sma budiluhur</h4>
+      <p>2023 - Sekarang</p>
+    </div>
+    <div class="item">
+      <h4>SMP budiluhur</h4>
+      <p>2021 - 2023</p>
+    </div>
+    <div class="item">
+      <h4>SD tunas muda ikkt</h4>
+      <p>2012 - 2021</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="title">
+    <h3>Kontak</h3>
+    <p>Tertarik bekerja sama?</p>
+  </div>
+  <div class="contact">
+    <p>Email: mervi@email.com</p>
+    <p>WhatsApp: 08592525453</p>
+    <a href="mailto:namakamu@email.com" class="btn">Kirim Email</a>
+  </div>
+</section>
+
+<footer>
+  © 2026 | Personal Landing Page
+</footer>
+
+</body>
+</html>
